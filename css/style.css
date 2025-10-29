@@ -1,0 +1,219 @@
+:root{
+    --yellow:#FFC54D;
+    --red:crimson;
+    --green:#53BF9D;
+    --white:whitesmoke;
+}
+
+body, h2{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.landing{
+    background-image: url('/pictures/img4.jpg');
+    /* makes the background image cover the entire area of the element */
+    background-size:cover; 
+    /* The background image stays centered on the page */
+    background-position: center;
+    height:100vh;
+    color:var(--white);
+}
+
+header a{
+    text-decoration:none;
+    color:var(--yellow);
+    min-width: 500px;
+}
+
+header{
+    /* the elements in the header come in same line and respinsive */
+    display:flex;
+    padding:1em;
+    flex-wrap: wrap;
+    row-gap: 1em;
+}
+
+#logo{
+    /* the logo should occupy 3 ratio */
+    flex:3;
+    font-size: 1.5em;
+    min-width: 300px;
+}
+
+nav{
+    /* the menu and location should occupy 2 ratio */
+    flex:2;
+    /* to give the menu and location in flex */
+    display: flex;
+    align-items: center;   
+}
+
+header h2 i, nav a i{
+    margin-right: .5em;
+   
+}
+
+nav a{
+    /* to give the menu and location in 1:1 ratio */
+    flex:1;
+}
+
+nav a:hover{
+    color:var(--green);
+}
+
+.maintext{
+    display: flex;
+    /* to display the element in column wise */
+    flex-direction:column;
+    height:50vh;
+    /* for main axis */
+    justify-content:center;
+    /* align-items:center; */
+    padding:2em;
+}
+
+.tagline1{
+    color:var(--red);
+    font-size: 2.5em;
+    font-weight: bolder; 
+}
+
+.tagline2{
+    color: var(--yellow);
+}
+
+.maintext div{
+    margin-top: .75em;
+}
+
+.maintext button{
+    color: var(--white);
+    font-weight: bolder;
+    background-color: var(--green);
+    border: 1px solid var(--green);
+    border-radius: 20px;
+    padding:7px;
+    width:13em;
+    margin-top: 2em;
+   
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    background: linear-gradient(to right, rgb(118, 114, 114), rgb(55, 54, 54));
+    color:var(--white);
+
+}
+
+#menuheading , #locheading{
+    color: var(--red);
+    background: linear-gradient(to right, rgb(118, 114, 114), rgb(55, 54, 54));
+    font-size: 2em;
+
+    display:flex;
+    justify-content: center;
+}
+
+th{
+    color:var(--green);
+    font-size: 1.4em;
+}
+
+table{
+    width:100%;
+    padding:1em;
+}
+
+.menu tr{
+    display:flex;
+    justify-content: center;
+    margin-top: .8em;
+}
+
+.menu td:nth-child(1){
+    flex:1;
+    justify-self: left;
+}
+
+.menu td:nth-child(2){
+    justify-self: right;
+}
+
+.maincourse{
+    grid-row:span 2;
+}
+
+.locations{
+    background: linear-gradient(to right,rgb(118, 114, 114), rgb(55, 54, 54));
+    color:var(--white);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.locations h3{
+    color:var(--green);
+    margin-bottom: .8em;
+    font-size: 1.4em;
+
+}
+
+.locations div{
+    flex:1;
+    padding: 1em;
+    min-width:250px;
+}
+
+footer{
+    color:var(--white);
+    background-color: rgb(44, 44, 44);
+    
+}
+
+footer .copyright{
+    padding-left: 25px;
+    padding-bottom: 10px;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.social-icons {
+  margin-top: 10px;
+  margin-bottom:10px;
+
+}
+
+.social-icons a {
+  color: white;
+  margin: 10px 19px;
+  text-decoration: none;
+  font-size: 20px;
+  display: inline-block;
+  transition: transform 0.3s, color 0.3s;
+}
+
+/* Hover Effects */
+.social-icons a:hover {
+  transform: scale(1.2);
+}
+
+.social-icons .facebook:hover {
+  color: #1877f2;
+}
+
+.social-icons .instagram:hover {
+  color: #e1306c;
+}
+
+.social-icons .twitter:hover {
+  color: #1da1f2;
+}
+
+
+
+
